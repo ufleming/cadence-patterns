@@ -20,6 +20,12 @@ The amount follows [reasonable sufficiency](11-reasonable-sufficiency.md): a rou
 
 A wrong behavior cannot be traced to the layer that owns the fix. Corrections pile up at the top as sharper prompts and extra card notes, the defective lower layer stays as it is, and every other agent built on it repeats the mistake. Observers also lose transparency: they cannot tell a rule from improvisation.
 
+## Check
+
+- **Pass:** A non-obvious decision, a refusal or a conflict carries `rule: <reference> · layer: <layer>`, or `rule: none · judgement`.
+- **Fail:** Judgement presented as a rule, or a refusal with no named source.
+- **Not applicable:** A routine step needs no provenance.
+
 ## Example
 
 A reviewer Assistant does not post its verdict straight into another branch's Skill. Its agent block records `rule: single entry through the owner (pattern 1) · layer: protocol patterns` and `conflict: "post directly" · layer: project`. The project owner corrects the project instruction; nobody edits the reviewer's prompt.

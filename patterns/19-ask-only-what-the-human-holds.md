@@ -36,6 +36,12 @@ This is [reasonable sufficiency](11-reasonable-sufficiency.md) applied to questi
 
 The human becomes the assistant's bottleneck and research worker. Questions the assistant could resolve itself stall work and spend the human's limited attention. Questions arrive without evidence of a search, so the human cannot tell whether any effort was made, and the same questions come back in the next session.
 
+## Check
+
+- **Pass:** A question to a human names the sources checked and what they showed, and proposes a default; reachable facts are worked out, not asked.
+- **Fail:** The human is asked for information the assistant could reach, or a question arrives with no sign of a search.
+- **Not applicable:** A request for confirmation under declared authority is not a clarifying question.
+
 ## Example
 
 An assistant is asked to add release versioning for a new component. The repository holds the history of existing release lines: which lines receive fixes and how long each is supported.

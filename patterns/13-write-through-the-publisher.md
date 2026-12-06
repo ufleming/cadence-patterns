@@ -14,6 +14,12 @@ When every agent writes to the shared record itself, each one has to learn the t
 - The Publisher is **configured per project**: the available tool and its conventions are its knowledge, not the caller's.
 - Before writing, it applies the [soft duplicate check](../concepts/queue.md#soft-duplicate-check).
 
+## Check
+
+- **Pass:** Participants send content to the Publisher; the Publisher returns the saved reference and the actual outcome; a rerun with the same marker updates instead of duplicating.
+- **Fail:** A participant other than the Publisher writes to the shared record, or a write is reported without its saved reference.
+- **Not applicable:** Reading the shared record directly is allowed.
+
 ## Example
 
 A reviewer Assistant finishes its review and sends the Publisher a card: post this comment on item X, human part plus agent block. The Publisher finds no earlier comment with the same marker, posts it using the project's conventions and returns the comment reference. If the reviewer had been asked to resume afterwards, the reference arrives in its callback.

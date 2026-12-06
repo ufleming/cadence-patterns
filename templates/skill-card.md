@@ -1,6 +1,6 @@
 # Skill card: `<skill name>`
 
-**Requested by:** `<caller>` · **Filled by:** `<immediate parent assistant>`
+**Requested by:** `<caller>` · **Filled by:** `<immediate parent assistant, or the entry point for a one-off run>`
 
 **Original request:** `<stable reference>` · **Related cards:** `<earlier requests/results and their relevance>`
 

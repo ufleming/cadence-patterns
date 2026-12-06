@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0 — 2026-12-06
+
+- **Who fills a Skill card** has one home: pattern 1. Only the Skill's immediate parent fills its card. New rule 5: for a one-off run of one Skill requested at the entry point, the entry point is that run's immediate parent; it fills the card and sends card and inputs to the Skill's owner, which validates and runs it. Pattern 2, the Card and Entry point concepts and the Skill card template link to it.
+- **Every pattern has a `## Check` section** (Pass / Fail / Not applicable), so each rule is observable. Pattern 11's "Review the handoff" section is renamed to Check. Validation now fails on a pattern without one.
+- **Pattern 18:** other questions to a human follow pattern 19; the requester's last word holds within the core (pattern 12) and the receiver's declared authority (pattern 17).
+
 ## 0.4.0 — 2026-11-27
 
 - New **pattern 18 "Intent first"**: the receiver of any request, human or card, restates the intent, then judges idea and implementation against it separately; answer order intent → strengths → broken how with an alternative → question only if the intent is unclear; proportional; the requester has the last word; replacing the how stays within declared authority.

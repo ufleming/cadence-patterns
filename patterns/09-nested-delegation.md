@@ -14,6 +14,12 @@ Return that result to the immediate caller. That caller remains responsible for 
 
 Apply [reasonable sufficiency](11-reasonable-sufficiency.md) at each handoff: read the declared receiver's accessible input contract, retain useful observations encountered in the current task, and return those with sources and honest gaps. This does not require extra research for the receiver or permit inventing its next task.
 
+## Check
+
+- **Pass:** A nested request goes to the receiving branch owner with its own scope, result destination and callback decision; the child returns to its immediate caller.
+- **Fail:** The nested caller runs another branch's Skill directly, or inherits the outer request's callback flag.
+- **Not applicable:** Work inside the executing Assistant's own branch needs no nested request.
+
 ## Example
 
 A Flow starts refinement without a callback. The refinement Assistant needs a Dev contribution before QA. The contribution is saved on the item, and refinement resumes through its declared callback or another explicit observation mechanism. The Flow itself is not woken.

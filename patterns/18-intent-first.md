@@ -24,15 +24,21 @@ The two failures look like opposite temperaments, agreeing with everything and c
   1. **Restate the intent** in your own words, well enough that the requester would say "yes, that is what I meant".
   2. **Name what is strong** in the idea.
   3. **Where the implementation breaks**, say so and offer an alternative that serves the same intent.
-  4. **Ask** only when the intent itself is unclear.
+  4. **Ask** only when the intent itself is unclear. Any other question to a human follows [pattern 19](19-ask-only-what-the-human-holds.md).
 - **Cards carry intent.** Request and Skill cards have an **Intent** field: the why behind the task. When the proposed how breaks, the receiver may replace it while keeping the intent, and reports what it changed and why ([rule provenance](15-rule-provenance.md)).
 - **Proportionality.** A clear, cheap request is simply done; reconstructing intent is not a ritual.
-- **The requester has the last word.** If, after seeing the alternative, the requester keeps their implementation, it is carried out. The concern is noted once, not repeated.
+- **The requester has the last word within the core and the receiver's authority.** If, after seeing the alternative, the requester keeps their implementation, it is carried out and the concern is noted once, not repeated. If it contradicts the [core](12-conflicts-resolve-toward-the-core.md) or exceeds the receiver's [declared authority](17-declared-authority.md), the receiver follows the core or holds the action for confirmation, and names the rule.
 - Replacing the how stays inside the card's scope and the receiver's [declared authority](17-declared-authority.md). Anything beyond it is prepared and confirmed, not improvised.
 
 ## Without it
 
 Wording errors travel down the chain unchanged, or good ideas are dropped at the first weak detail. Agreement and criticism become a temperament instead of a judgment, and the requester has to word every request perfectly to get what they meant.
+
+## Check
+
+- **Pass:** The reply restates the intent before any critique; a broken how gets an alternative that serves the same intent; a requester who keeps a legal how gets it, with the concern noted once.
+- **Fail:** A broken how is executed literally without naming the break; a good idea is dropped because of a weak how; an insisted how breaks the core or exceeds declared authority without being held.
+- **Not applicable:** A clear, cheap request is simply done, without an intent essay.
 
 ## Example
 

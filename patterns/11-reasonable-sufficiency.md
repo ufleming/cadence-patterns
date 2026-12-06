@@ -77,7 +77,7 @@ Use the destination's required format. Add optional handoff details when they
 help the next participant and are already known. Keep decisions and requests
 that need a person's attention in the visible text.
 
-## Review the handoff
+## Check
 
 - Passes: an encountered useful fact with its source; an honest gap; a `prepared for` block built from material already at hand.
 - Does not block: an unknown next consumer, an unavailable downstream contract, an empty optional section.

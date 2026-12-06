@@ -24,6 +24,12 @@ The amount follows [reasonable sufficiency](11-reasonable-sufficiency.md): enoug
 
 An interrupted session loses the work. Decisions are made again, possibly differently; finished steps are repeated or skipped; a second executor cannot take over. Continuity depends on one context window surviving.
 
+## Check
+
+- **Pass:** Before the session may end, the record at the item holds decisions with reasons, progress with references and the stop point; a resumed session continues from it without redoing recorded decisions.
+- **Fail:** State exists only in the session, or a resumed executor asks what was already decided.
+- **Not applicable:** A task finished within one step needs only its result.
+
 ## Example
 
 An Assistant updating twelve descriptions finishes seven when its session ends. Its record on the item lists the seven with references, the decision to keep old links as redirects, and `next: description 8 · needs: exemplar link`. A new session reads the record and continues at description 8 without asking anyone what was decided.

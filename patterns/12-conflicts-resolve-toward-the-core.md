@@ -19,6 +19,12 @@ Agents accumulate instructions from several [layers](../concepts/layer.md): prot
 | Entry point / project | its own conventions | core set + layer set |
 | Card | the element's role, Skills and authority; the current task | all inherited sets + its own |
 
+## Check
+
+- **Pass:** A contradicting instruction is not followed; the result names both rules and their layers.
+- **Fail:** A higher-layer instruction silently overrides card handling, ownership or callbacks.
+- **Not applicable:** A refinement (an added field, a narrower limit) is followed without a conflict note.
+
 ## Example
 
 A project instruction tells an Assistant to post a reviewer's verdict straight into another branch's Skill. The Assistant instead sends a request to that branch's owner (core: single entry through the owner), and records in its agent block that the instruction conflicts with the core. The foundation smoke set, which checks owner routing, still passes for this Assistant.
