@@ -32,6 +32,12 @@ Saving a comment or artifact and waking a caller are different operations. If an
 
 For example, a Developer asks a Publisher to create a draft PR and predeclares its own draft-review continuation. The Publisher returns the saved PR reference and actual publication outcome. The Developer reviews it through its Skill owner and admits it to review only if the check passes.
 
+## Check
+
+- **Pass:** The caller states a callback decision for this call; a requested callback carries the resume context, the Skill to run on arrival and the original-request link; the executor fills the actual result without choosing the caller's next task.
+- **Fail:** A caller that needs the answer waits on memory instead of a ticket; the executor invents a next step; a completion-only caller receives `pending` updates.
+- **Not applicable:** A Flow that looks for its result on its next run needs no callback.
+
 ## Template
 
 See [templates/callback-ticket.md](../templates/callback-ticket.md).

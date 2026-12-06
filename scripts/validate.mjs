@@ -13,4 +13,5 @@ for(const name of files){const body=fs.readFileSync(path.join(root,name),'utf8')
 assert(fs.readFileSync(path.join(root,'concepts/queue.md'),'utf8').includes('Only the [Gardener]'));
 assert(fs.readFileSync(path.join(root,'patterns/08-card-queues.md'),'utf8').includes('Keep later requests separate'));
 for(const rel of manifest.patterns.filter(p=>Number(path.basename(p).slice(0,2))>=15))assert(fs.readFileSync(path.join(root,rel),'utf8').includes('\n## Without it\n'),`Missing "Without it" section: ${rel}`);
+for(const rel of manifest.patterns)assert(fs.readFileSync(path.join(root,rel),'utf8').includes('\n## Check\n'),`Missing "Check" section: ${rel}`);
 console.log(JSON.stringify({documents:files.length,relativeLinks:links,version:pkg.version,publicBoundary:'passed',status:'passed'}));

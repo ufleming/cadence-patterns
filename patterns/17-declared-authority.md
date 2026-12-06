@@ -24,6 +24,12 @@ An assistant that decides case by case whether to act or to ask behaves differen
 
 Autonomy is improvised. Observers cannot predict or audit what an assistant will do, the same request leads to different outcomes, and a confirmation step disappears silently whenever a run decides it is unnecessary.
 
+## Check
+
+- **Pass:** The description lists on its own, with confirmation (with the confirmer) and, optionally, never; an undeclared action is prepared and held with the confirmer recorded.
+- **Fail:** An undeclared action is taken, or a delegate acts on its caller's authority.
+- **Not applicable:** A layer that narrows authority (requires more confirmation) is followed without changing the description.
+
 ## Example
 
 A Developer Assistant declares: on its own — open a draft change, comment on items; with confirmation (owner) — merge, release; never — edit another branch's Skill. Asked to "finish the change", it opens the draft, records `waiting: merge · confirmer: owner`, and stops there.

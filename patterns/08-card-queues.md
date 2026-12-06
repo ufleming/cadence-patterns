@@ -18,6 +18,12 @@ Direct calls block the caller and make every agent depend on the others being av
 - Before writing a result, apply the [soft duplicate check](../concepts/queue.md#soft-duplicate-check): no result with your marker → write it; one exists → merge quietly. No hard locks.
 - Do not send unsolicited `pending` updates. Completion callbacks and explicitly requested progress subscriptions are distinct.
 
+## Check
+
+- **Pass:** A later request on an active item stays a separate card with its own result and callback obligations; only the Gardener marks Emergency; a rerun with the same marker updates its result instead of duplicating it.
+- **Fail:** Requests are merged or active instructions overwritten; an Assistant calls another directly; a completion-only caller is woken by `pending`.
+- **Not applicable:** Explicitly requested progress subscriptions do receive progress.
+
 ## Example
 
 A Flow requests refinement of five items. A Gardener then requests more work on one of them. The incoming worker links both cards, keeps the second queued and supplies the earlier result as context when available. A Gardener-marked Emergency is placed next without rewriting the active request. No completion-only caller is woken merely because a card is pending.

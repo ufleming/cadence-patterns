@@ -14,3 +14,9 @@ Without an exemplar, each new element copies whichever neighbour its author happ
 - The split between the human part and the agent block is described in [two audiences](14-two-audiences.md).
 
 Agents migrating an old element find the newest layout through its exemplar link.
+
+## Check
+
+- **Pass:** The description links its exemplar, opens with a one-sentence idea, reads top-down, and puts agent-only material collapsed at the end.
+- **Fail:** No exemplar link, or the description opens with details.
+- **Not applicable:** The exemplar itself links no exemplar.

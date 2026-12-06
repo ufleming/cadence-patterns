@@ -12,3 +12,9 @@ When a Skill also decides *what* to work on, it cannot be reused: every caller w
 - An owner [Assistant](../concepts/assistant.md) forms a pool from its own context.
 - A one-off request through the [entry point](../concepts/entry-point.md) is clarified before it reaches the Skill.
 - The Skill receives concrete items on a card and does only its job (e.g. refinement only refines).
+
+## Check
+
+- **Pass:** The Skill's input lists concrete items, and its text holds no filter, ordering or "pick the next item" logic.
+- **Fail:** A Skill selects, filters or orders its own inputs.
+- **Not applicable:** Validating an input (for example rejecting an item that is already claimed) is not selection.

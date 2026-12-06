@@ -17,6 +17,12 @@ A text written for both humans and agents at once serves neither: humans wade th
 - The amount in both parts follows [reasonable sufficiency](11-reasonable-sufficiency.md): proportional to the task, never padded.
 - The human part must stand on its own; the agent block may refer to it rather than repeat it.
 
+## Check
+
+- **Pass:** The human part stands alone and reads simple to complex; agent material is collapsed at the end.
+- **Fail:** Machine detail in the human part, or a human part that only makes sense with the agent block.
+- **Not applicable:** A machine-only record that no human reads (for example a ledger line) has no human part.
+
 ## Example
 
 A QA comment opens with what will be tested and the main risk in two sentences, then lists the scenarios. Its collapsed agent block holds the exact test depth and aspect for an evaluation run, plus a `prepared for: verification` section with fixture references.
