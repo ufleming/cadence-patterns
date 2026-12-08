@@ -6,7 +6,7 @@ Cadence Patterns publishes reusable concepts and interaction rules. A versioned 
 | --- | --- | --- |
 | Concept | Skill, Assistant, Flow, Gardener, card, callback, queue, core behavior, layer, Publisher | `concepts/` |
 | Pattern | Problem, rule, what breaks without it, abstract example | `patterns/` |
-| Contract | Reusable card and description templates (request, Skill card, callback, Assistant, Flow) | `templates/` |
+| Contract | Reusable card and description templates (request, Intent card, Skill card, callback, question card, Assistant, Flow) | `templates/` |
 | Worked example | One request through the whole interaction; one assistant from creation to its first card | `docs/request-lifecycle.md`, `docs/assistant-lifecycle.md` |
 | Distribution | Version, inventory, validation, artifact | `manifest.json`, `package.json`, `docs/releases.md` |
 

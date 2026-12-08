@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.0 — 2026-12-08
+
+- New **Intent card** template (`templates/intent-card.md`): request card version 2, filled by an entry point from a person's raw request before any work starts. It extends the request card additively. Required: Objective (the version 2 `intent` field), Expected outcome, Authority envelope and Original reference (pointer and SHA-256 hash of the retained raw request); the entry point always fills a Fidelity report with one row per clause. `unknown` is valid for every field except Objective. Constraints keep the person's exact words; the authority envelope names a source for every allowed item, lists what is not granted, and later hops may only narrow it; delegates receive the intent, never the raw request.
+- New **question card** template (`templates/question-card.md`): one open question from a stuck assistant to the assistant that owns it, published by the owner. Callback on by default; four outcomes (answered, passed up, escalated to a person, returned unexecuted); identity and correlation unchanged on every hop, the chain is the return route; one question, one card per receiving owner via a dedup key; append-only additions; every answer carries who decided, the level (green, yellow or red), the basis and how to undo it. Yellow only when the recommended option or stub is reversible; a person's later answer replaces it through the undo without a second resume.
+- New **pattern 20 "A question climbs the owner chain"**: a question an assistant cannot settle goes to its owner one hop at a time (or one area hop to the owner of its area); each owner answers inside its authority or adds its context and passes the card up; the answer returns down the same chain; only the top entry point asks a person; no silent waiting; one question, one card.
+- **Pattern 19** gains item 2a "Ask your owner next", linking pattern 20.
+
 ## 0.5.0 — 2026-12-06
 
 - **Who fills a Skill card** has one home: pattern 1. Only the Skill's immediate parent fills its card. New rule 5: for a one-off run of one Skill requested at the entry point, the entry point is that run's immediate parent; it fills the card and sends card and inputs to the Skill's owner, which validates and runs it. Pattern 2, the Card and Entry point concepts and the Skill card template link to it.
