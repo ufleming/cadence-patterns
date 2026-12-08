@@ -20,6 +20,7 @@ Route each question to whoever is best placed to answer it:
    - values and priorities;
    - facts that exist in no source the assistant can reach (for example, what the owner pays for a subscription).
 2. **Ask yourself first.** Before a question goes to the human, list where the answer could be (the repository, the backlog, the issue history, documents, connected tools), look there and work it out. Results of working through information are the assistant's job, not the human's.
+   - **2a. Ask your owner next.** Inside a delegation chain, a question you cannot settle goes to your owner on its [question card](../templates/question-card.md) before any person sees it ([pattern 20](20-question-climbs-the-owner-chain.md)). Only the top entry point asks the person.
 3. **Ask for the path, not the answer.** When information is missing and you cannot get it, ask where it is or for access to it: "this is likely in X, which I cannot reach; grant access or tell me where it is recorded". Then do the work yourself.
 
 When a question does go to the human:

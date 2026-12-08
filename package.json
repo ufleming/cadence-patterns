@@ -1,6 +1,6 @@
 {
   "name": "@ufleming/cadence-patterns",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "private": false,
   "description": "Public protocol concepts, patterns and card templates",
   "license": "Apache-2.0",

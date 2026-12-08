@@ -71,12 +71,15 @@ The [catalog classification guide](docs/classification.md) defines Work type and
 | 17 | [Declared authority](patterns/17-declared-authority.md) | draft |
 | 18 | [Intent first](patterns/18-intent-first.md) | draft |
 | 19 | [Ask the human only what only the human holds](patterns/19-ask-only-what-the-human-holds.md) | draft |
+| 20 | [A question climbs the owner chain](patterns/20-question-climbs-the-owner-chain.md) | draft |
 
 ## Templates
 
 - [Initiating request card](templates/request-card.md)
+- [Intent card](templates/intent-card.md) (request card version 2)
 - [Skill card](templates/skill-card.md)
 - [Callback ticket](templates/callback-ticket.md)
+- [Question card](templates/question-card.md)
 - [Assistant description](templates/assistant.md)
 - [Flow description](templates/flow.md)
 
