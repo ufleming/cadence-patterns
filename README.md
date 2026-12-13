@@ -72,6 +72,7 @@ The [catalog classification guide](docs/classification.md) defines Work type and
 | 18 | [Intent first](patterns/18-intent-first.md) | draft |
 | 19 | [Ask the human only what only the human holds](patterns/19-ask-only-what-the-human-holds.md) | draft |
 | 20 | [A question climbs the owner chain](patterns/20-question-climbs-the-owner-chain.md) | draft |
+| 21 | [Extensions declare their host as a peer dependency](patterns/21-extensions-declare-their-host-as-a-peer.md) | draft |
 
 ## Templates
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- New **pattern 21 "Extensions declare their host as a peer dependency"**: a package that extends a host lists the host in `peerDependencies`, never in `dependencies`; one host copy per project at the top level; a missing host is installed from the peer declaration and a conflict fails loudly with `ERESOLVE` instead of nesting a silent duplicate; the host's doctor fails on more than one host copy or an unsatisfied peer range; adding an extension is one command that aligns versions; the peer range is chosen deliberately and its reason recorded; a check derived from the dependency graph fails when a host is a regular dependency of an extension.
+
 ## 0.6.0 — 2026-12-08
 
 - New **Intent card** template (`templates/intent-card.md`): request card version 2, filled by an entry point from a person's raw request before any work starts. It extends the request card additively. Required: Objective (the version 2 `intent` field), Expected outcome, Authority envelope and Original reference (pointer and SHA-256 hash of the retained raw request); the entry point always fills a Fidelity report with one row per clause. `unknown` is valid for every field except Objective. Constraints keep the person's exact words; the authority envelope names a source for every allowed item, lists what is not granted, and later hops may only narrow it; delegates receive the intent, never the raw request.
