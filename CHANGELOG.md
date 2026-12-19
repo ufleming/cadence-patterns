@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Pattern 17**: an undeclared action is decided by its effect: taken and recorded when it is reversible and inside the task, held when it is one of the five cases in pattern 19. A confirmation covers its class of work. **Pattern 19**: only five cases reach a person, once, and no other work waits.
 - New **pattern 21 "Extensions declare their host as a peer dependency"**: a package that extends a host lists the host in `peerDependencies`, never in `dependencies`; one host copy per project at the top level; a missing host is installed from the peer declaration and a conflict fails loudly with `ERESOLVE` instead of nesting a silent duplicate; the host's doctor fails on more than one host copy or an unsatisfied peer range; adding an extension is one command that aligns versions; the peer range is chosen deliberately and its reason recorded; a check derived from the dependency graph fails when a host is a regular dependency of an extension.
 
 ## 0.6.0 — 2026-12-08
