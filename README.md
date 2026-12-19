@@ -96,4 +96,4 @@ Issues and PRs are welcome. A good pattern proposal states the problem, the rule
 
 ## License
 
-[Apache License 2.0](LICENSE). Contributions are accepted under the same license.
+[Apache License 2.0](LICENSE), with a [NOTICE](NOTICE). Contributions are accepted under the same license.

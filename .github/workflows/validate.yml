@@ -14,6 +14,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Licence (file, package field, README and packed package agree)
+        run: node scripts/licence-check.cjs
       - run: npm test
       - run: npm pack
       - uses: actions/upload-artifact@v4
